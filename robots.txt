@@ -100,4 +100,5 @@ Sitemap: https://revelationary.online/sitemap-study-sv-skb.xml
 Sitemap: https://revelationary.online/sitemap-study-id-tsi.xml
 Sitemap: https://revelationary.online/sitemap-study-nl-nld1939.xml
 Sitemap: https://revelationary.online/sitemap-study-vi-ovcb.xml
+# Article feed: https://revelationary.online/rss.xml
 # https://revelationary.online/llms.txt
