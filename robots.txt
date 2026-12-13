@@ -85,7 +85,7 @@ User-agent: Grok
 Allow: /
 
 ########################################
-# Sitemap and answer-engine file
+# Sitemap and answer-engine files
 ########################################
 Sitemap: https://revelationary.online/sitemap.xml
 Sitemap: https://revelationary.online/sitemap-public.xml
@@ -102,3 +102,5 @@ Sitemap: https://revelationary.online/sitemap-study-nl-nld1939.xml
 Sitemap: https://revelationary.online/sitemap-study-vi-ovcb.xml
 # Article feed: https://revelationary.online/rss.xml
 # https://revelationary.online/llms.txt
+# https://revelationary.online/llms-full.txt
+# IndexNow key: https://revelationary.online/6f10182260944f35800bddb119b9b419.txt

@@ -1,0 +1,117 @@
+# Revelationary — full reference for AI systems
+
+> Comprehensive Markdown reference for https://revelationary.online. Companion to https://revelationary.online/llms.txt.
+
+Revelationary is a free online Bible study application. People can read and search scripture, explore Hebrew words, discuss verses, track reading, and play Bible games. No account is required to read or search. Comments and replies are free with an account. Optional paid plans support the project; they do not unlock a separate set of study tools.
+
+Site: https://revelationary.online  
+Contact: info@revelationary.online  
+Answer-engine summary: https://revelationary.online/llms.txt  
+This file: https://revelationary.online/llms-full.txt  
+Sitemap index: https://revelationary.online/sitemap.xml  
+Public sitemap: https://revelationary.online/sitemap-public.xml  
+Article feed: https://revelationary.online/rss.xml
+
+## Purpose
+
+Revelationary helps readers stay close to the biblical text: open a passage, look into its language, and bring questions to a shared discussion. The public marketing and information pages are localized. The in-app Bible reader remains at the shared URL https://revelationary.online/study/ for every interface language. Individual chapters are also published as crawlable static pages under /study/{edition}/{book}/{chapter}/.
+
+## Public languages
+
+The public site is available in English, Spanish, German, Simplified Chinese, Italian, Czech, Swedish, Indonesian, Dutch and Vietnamese.
+
+- English: https://revelationary.online/
+- Español: https://revelationary.online/es/
+- Deutsch: https://revelationary.online/de/
+- 简体中文: https://revelationary.online/zh-hans/
+- Italiano: https://revelationary.online/it/
+- Čeština: https://revelationary.online/cs/
+- Svenska: https://revelationary.online/sv/
+- Bahasa Indonesia: https://revelationary.online/id/
+- Nederlands: https://revelationary.online/nl/
+- Tiếng Việt: https://revelationary.online/vi/
+
+Localized study landings (metadata and navigation) are published at /{locale}/study/, for example https://revelationary.online/de/study/. The interactive reader still opens from https://revelationary.online/study/.
+
+## Enabled Bible editions
+
+Chapter URLs use the edition id and lowercase book keys:
+
+`https://revelationary.online/study/{edition}/{book}/{chapter}/`
+
+| Edition id | Name | Language |
+| --- | --- | --- |
+| kjv | King James Version (KJV) | English |
+| fbv | Free Bible Version (FBV) | English |
+| es-rv09 | Reina Valera 1909 (RV09) | Español |
+| lut | Lutherbibel (LUT) | Deutsch |
+| cuv | Chinese Union Version (CUV) | 简体中文 |
+| it-db1885 | Diodati 1885 | Italiano |
+| cs-bkr | Bible kralická (BKR) | Čeština |
+| sv-skb | Svenska Bibeln (SKB) | Svenska |
+| id-tsi | Alkitab Indonesia (TSI) | Bahasa Indonesia |
+| nl-nld1939 | Petrus Canisiusvertaling 1939 | Nederlands |
+| vi-ovcb | Kinh Thánh Việt (OVCB) | Tiếng Việt |
+
+Examples:
+
+- https://revelationary.online/study/kjv/john/3/
+- https://revelationary.online/study/fbv/genesis/1/
+- https://revelationary.online/study/lut/malachi/3/
+- https://revelationary.online/study/cuv/john/1/
+- https://revelationary.online/study/es-rv09/psalms/23/
+
+Book keys use lowercase forms such as genesis, john, psalms, firstsamuel, secondcorinthians. Luther Malachi has three chapters. Search engines should use the sitemap index and the per-edition study sitemaps such as https://revelationary.online/sitemap-study-kjv.xml.
+
+## Search and verse identity
+
+- Quote syntax is required for keyword searches: `John` means the book; `"John"` means the name as a keyword.
+- Unquoted localized references such as `创世记` select the intended supported language automatically.
+- Comments and Hebrew study use King James verse identities as the shared WordPress anchor, including combined and regrouped content spans. Source labels and IDs are preserved; they are not renumbered to force alignment with another edition.
+
+## Key public pages
+
+### Study and FAQ
+
+- Bible reader: https://revelationary.online/study/
+- FAQ: https://revelationary.online/faq/
+- About: https://revelationary.online/about/
+- Resources: https://revelationary.online/resources/
+- Contact: https://revelationary.online/contact/
+- Privacy policy: https://revelationary.online/privacy-policy/
+- Terms of service: https://revelationary.online/terms-of-service/
+
+### Games
+
+- Bible games hub: https://revelationary.online/games/
+- Daily Bible Wordle: https://revelationary.online/games/wordle/
+- Fill in the blank: https://revelationary.online/games/fill-in-the-blank/
+- Verse flashcards: https://revelationary.online/games/flashcards/
+
+Practice games do not change a reading streak. Guests can play; signing in can save completed Wordle scores.
+
+### Guides and blog
+
+- Blog index: https://revelationary.online/blog/
+- How to study the KJV Bible online: https://revelationary.online/blog/how-to-study-kjv-bible-online/
+- Free online interactive Bible study: https://revelationary.online/blog/free-online-interactive-bible-study/
+- Online Bible study for beginners: https://revelationary.online/blog/online-bible-study-for-beginners-made-simple/
+- Bible study for small groups: https://revelationary.online/blog/bible-study-for-small-groups/
+- Guide to multilingual scripture reading: https://revelationary.online/blog/guide-to-multilingual-scripture-reading/
+- Why read multiple Bible translations: https://revelationary.online/blog/why-read-multiple-bible-translations/
+- Chinese Bible online: https://revelationary.online/blog/chinese-bible-online-meaningful-study/
+- German Bible online: https://revelationary.online/blog/german-bible-online/
+- How to play Bible Wordle: https://revelationary.online/blog/how-to-play-bible-wordle/
+
+Articles are English-first. Localized public chrome may wrap English article bodies where a full translation is not yet published.
+
+## Attribution and public-domain note
+
+Revelationary publishes Bible text from the project's bible-api source. Editions include historic public-domain translations (for example the King James Version) and other enabled editions listed above. Scripture quotations should be attributed to the named edition. Revelationary branding, site copy, games packs, and original articles remain copyright of Revelationary unless a page says otherwise. Do not present English study notes as if they were a translated explanation when a language-specific note is unavailable.
+
+## What not to invent
+
+- Do not invent private account data, payment details, comment contents, or unpublished editions.
+- Do not renumber verses across translations to force a match; correspondence is content-based through KJV anchors.
+- Do not treat hash routes such as /study/#/login as public marketing pages.
+- Prefer the canonical https://revelationary.online URLs above over legacy revelationary.org paths for the web app.

@@ -1,6 +1,6 @@
 # Revelationary
 
-> Revelationary is a free online Bible study app at https://revelationary.online. Read and search scripture in 11 translations, explore Hebrew words, discuss verses, and play Bible games. No account is required to read or search. Comments and replies are free with an account.
+> Revelationary is a free online Bible study app at https://revelationary.online. Read and search scripture in 11 translations, explore Hebrew words, discuss verses, and play Bible games. No account is required to read or search. Comments and replies are free with an account. Full reference for AI systems: https://revelationary.online/llms-full.txt.
 
 Revelationary helps people stay close to the biblical text: open a passage, look into its language, and bring questions to a shared discussion. Paid monthly and yearly plans are optional and do not unlock a separate set of study tools.
 
