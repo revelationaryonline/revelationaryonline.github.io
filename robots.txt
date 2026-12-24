@@ -2,7 +2,7 @@
 # https://www.robotstxt.org/robotstxt.html
 
 ########################################
-# Default: allow everything (except private areas)
+# Default: allow public content, keep private areas closed
 ########################################
 User-agent: *
 Allow: /
@@ -11,78 +11,148 @@ Disallow: /admin/
 Disallow: /private/
 
 ########################################
-# Explicitly allow known AI & SEO crawlers
-# (Redundant but signals intent & clarity)
+# Named AI and search crawlers
+# Each group repeats the private-path disallows because a matching
+# User-agent block does not inherit rules from User-agent: *.
 ########################################
 
 User-agent: GPTBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: OpenAI
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Applebot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: CCBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: FacebookExternalHit
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Twitterbot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Google-CloudVertexBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 User-agent: Grok
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
 ########################################
 # Sitemap and answer-engine files
