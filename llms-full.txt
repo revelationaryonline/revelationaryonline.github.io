@@ -10,6 +10,7 @@ Answer-engine summary: https://revelationary.online/llms.txt
 This file: https://revelationary.online/llms-full.txt  
 Sitemap index: https://revelationary.online/sitemap.xml  
 Public sitemap: https://revelationary.online/sitemap-public.xml  
+Blog sitemap: https://revelationary.online/sitemap-blog.xml  
 Article feed: https://revelationary.online/rss.xml
 
 ## Purpose

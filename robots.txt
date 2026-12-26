@@ -159,6 +159,7 @@ Disallow: /private/
 ########################################
 Sitemap: https://revelationary.online/sitemap.xml
 Sitemap: https://revelationary.online/sitemap-public.xml
+Sitemap: https://revelationary.online/sitemap-blog.xml
 Sitemap: https://revelationary.online/sitemap-study-kjv.xml
 Sitemap: https://revelationary.online/sitemap-study-fbv.xml
 Sitemap: https://revelationary.online/sitemap-study-es-rv09.xml
